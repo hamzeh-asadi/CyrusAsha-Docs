@@ -18,4 +18,4 @@ All screenshots use synthetic test data; earlier branding is labeled. BidarGener
 Official website: [CyrusAsha](https://hamzeh-asadi.runasp.net/cyrusasha).
 
 
-Contact: [Telegram direct](https://t.me/CyrusAshaTech?direct) · cyrusasha.tech@gmail.com · cyrusasha.tech@outlook.com. News: [Telegram](https://t.me/CyrusAshaTech) · [WhatsApp channel](https://whatsapp.com/channel/0029VbEBOUpC6ZvcNJJt4H2r).
+Contact: [Telegram direct](https://t.me/CyrusAshaTech?direct) · cyrusasha.tech@gmail.com · cyrusasha.tech@outlook.com · [LinkedIn](https://www.linkedin.com/in/hamzeh-asadi/). News: [Telegram](https://t.me/CyrusAshaTech) · [WhatsApp channel](https://whatsapp.com/channel/0029VbEBOUpC6ZvcNJJt4H2r).
