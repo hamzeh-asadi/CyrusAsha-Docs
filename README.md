@@ -19,3 +19,12 @@ Official website: [CyrusAsha](https://hamzeh-asadi.runasp.net/cyrusasha).
 
 
 Contact: [Telegram direct](https://t.me/CyrusAshaTech?direct) · cyrusasha.tech@gmail.com · cyrusasha.tech@outlook.com · [LinkedIn](https://www.linkedin.com/in/hamzeh-asadi/). News: [Telegram](https://t.me/CyrusAshaTech) · [WhatsApp channel](https://whatsapp.com/channel/0029VbEBOUpC6ZvcNJJt4H2r).
+
+## Detailed customer documentation / راهنماهای تفصیلی
+
+| Product | English | فارسی |
+|---|---|---|
+| CyrusAsha EIS | [Overview](https://hamzeh-asadi.github.io/CyrusAsha-Docs/manuals/eis/EIS-PRODUCT-OVERVIEW.html) ([MD](manuals/eis/EIS-PRODUCT-OVERVIEW.md)) · [Guide](https://hamzeh-asadi.github.io/CyrusAsha-Docs/manuals/eis/EIS-CUSTOMER-GUIDE-EN.html) ([MD](manuals/eis/EIS-CUSTOMER-GUIDE-EN.md)) | [معرفی](https://hamzeh-asadi.github.io/CyrusAsha-Docs/manuals/eis/EIS-PRODUCT-OVERVIEW.html) ([MD](manuals/eis/EIS-PRODUCT-OVERVIEW.md)) · [راهنما](https://hamzeh-asadi.github.io/CyrusAsha-Docs/manuals/eis/EIS-CUSTOMER-GUIDE-FA.html) ([MD](manuals/eis/EIS-CUSTOMER-GUIDE-FA.md)) |
+| CyrusAsha Private AI | [Guide](https://hamzeh-asadi.github.io/CyrusAsha-Docs/manuals/private-ai/PUBLIC-USER-MANUAL-en.html) ([MD](manuals/private-ai/PUBLIC-USER-MANUAL-en.md)) | [راهنما](https://hamzeh-asadi.github.io/CyrusAsha-Docs/manuals/private-ai/PUBLIC-USER-MANUAL-fa.html) ([MD](manuals/private-ai/PUBLIC-USER-MANUAL-fa.md)) |
+| CyrusAsha PDF Translator Pro | [Overview](https://hamzeh-asadi.github.io/CyrusAsha-Docs/manuals/pdf/PRODUCT-OVERVIEW-EN.html) ([MD](manuals/pdf/PRODUCT-OVERVIEW-EN.md)) · [Guide](https://hamzeh-asadi.github.io/CyrusAsha-Docs/manuals/pdf/CUSTOMER-GUIDE-EN.html) ([MD](manuals/pdf/CUSTOMER-GUIDE-EN.md)) | [معرفی](https://hamzeh-asadi.github.io/CyrusAsha-Docs/manuals/pdf/PRODUCT-OVERVIEW-FA.html) ([MD](manuals/pdf/PRODUCT-OVERVIEW-FA.md)) · [راهنما](https://hamzeh-asadi.github.io/CyrusAsha-Docs/manuals/pdf/CUSTOMER-GUIDE-FA.html) ([MD](manuals/pdf/CUSTOMER-GUIDE-FA.md)) |
+| BidarGeneration | [Overview (Persian only)](https://hamzeh-asadi.github.io/CyrusAsha-Docs/manuals/bidar/01-Product-fa.html) ([MD](manuals/bidar/01-Product-fa.md)) · [Guide (Persian only)](https://hamzeh-asadi.github.io/CyrusAsha-Docs/manuals/bidar/02-User-Manual-fa.html) ([MD](manuals/bidar/02-User-Manual-fa.md)) | [معرفی](https://hamzeh-asadi.github.io/CyrusAsha-Docs/manuals/bidar/01-Product-fa.html) ([MD](manuals/bidar/01-Product-fa.md)) · [راهنما](https://hamzeh-asadi.github.io/CyrusAsha-Docs/manuals/bidar/02-User-Manual-fa.html) ([MD](manuals/bidar/02-User-Manual-fa.md)) |
