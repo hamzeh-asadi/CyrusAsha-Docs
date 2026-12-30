@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="CyrusAsha Private AI — Personal Lab user guide"><title>CyrusAsha Private AI — Personal Lab user guide | CyrusAsha</title><link rel="stylesheet" href="../../style.css"></head><body><a class="skip" href="#content">Skip to content</a><header class="site"><div class="shell top"><a class="brand" href="../../index.html"><img class="brand-mark" src="../../assets/cyrusasha-logo.png" alt="Blue and gold eagle emblem" width="96" height="96"><span><strong>CyrusAsha</strong><small>Product documentation</small></span></a><nav aria-label="Products"><a href="../../index.html">Products</a><a href="../../eis.html">EIS</a><a href="../../private-ai.html">Private AI</a><a href="../../pdf-translator.html">PDF Translator Pro</a><a href="../../bidar-generation.html">BidarGeneration</a><a href="../../open-source.html">Open source</a><a class="language" href="PUBLIC-USER-MANUAL-fa.html" lang="fa" hreflang="fa">فارسی</a></nav></div></header><main id="content" class="shell"><article class="manual-document"><nav class="manual-actions" aria-label="Guide navigation"><a href="../../private-ai.html">Back to product brochure</a><a href="PUBLIC-USER-MANUAL-en.md">Markdown source</a></nav><h1 id="cyrusasha-private-ai--personal-lab-user-guide">CyrusAsha Private AI — Personal Lab user guide</h1>
+<p><strong>Release scope:</strong> 0.2.0 V2 Personal Lab / controlled demonstration only. This is a candidate public manual, not a commercial release announcement. Use only synthetic or already public documents. Do not upload confidential, customer, employee, medical, legal or financial material. Active files and databases are not application-encrypted; host isolation and production readiness are not established. An encrypted recovery bundle does not encrypt the live workspace.</p>
+<nav class="manual-toc" aria-label="Table of contents"><h2>Contents</h2><ol><li><a href="#what-it-does">What it does</a></li><li><a href="#before-you-begin">Before you begin</a></li><li><a href="#1-sign-in">1. Sign in</a></li><li><a href="#2-know-your-permissions">2. Know your permissions</a></li><li><a href="#3-browse-and-inspect-a-document">3. Browse and inspect a document</a></li><li><a href="#4-reviewer-review-and-approve">4. Reviewer: review and approve</a></li><li><a href="#5-ask-with-sources">5. Ask with sources</a></li><li><a href="#6-translate-a-passage">6. Translate a passage</a></li><li><a href="#7-export-reviewed-work">7. Export reviewed work</a></li><li><a href="#8-personalize-or-troubleshoot">8. Personalize or troubleshoot</a></li></ol></nav><h2 id="what-it-does">What it does</h2>
+<p>Private AI lets you organize local files, extract/review PDF text, ask questions from reviewed passages with source citations, translate selected passages between Persian and English, and export reviewed work. The interface supports Persian RTL and English. The supplied lab does not include a managed runtime/model bundle or qualified OCR package; actual processing depends on configured and compatible existing local components. Arabic OCR-pack presence is not proof of Arabic qualification.</p>
+<h2 id="before-you-begin">Before you begin</h2>
+<p>Obtain an operator-provided copy of the Personal Lab and a test account. Ask the operator to start the workspace and confirm the local model and extraction status. Do not expose the workspace on the LAN or public internet or install unknown files. Only the workspace owner can provision documents and grant access. Closing the browser alone does not stop the service.</p>
+<h3 id="1-sign-in">1. Sign in</h3>
+<ol type="1">
+<li>Open the local workspace provided by your operator, choose interface language (Persian/English), and use your assigned account credentials.</li>
+<li>Choose <strong>Continue</strong>. If the local service is unavailable, retry when the operator confirms it is running. Do not share credentials or enrollment material.</li>
+<li>Sign out once finished. A new login for the same account invalidates the previous session; one-hour expiry and restart end sessions.</li>
+</ol>
+<h3 id="2-know-your-permissions">2. Know your permissions</h3>
+<div class="manual-table" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th scope="col">Task</th>
+<th scope="col">Viewer</th>
+<th scope="col">Reviewer</th>
+<th scope="col">Workspace owner/admin</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Browse granted documents and registered PDFs</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+</tr>
+<tr class="even">
+<td>Download granted original and export reviewed results</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+</tr>
+<tr class="odd">
+<td>Ask approved pages and request translation draft</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+</tr>
+<tr class="even">
+<td>Correct and approve extracted text; approve translation</td>
+<td>No</td>
+<td>Yes</td>
+<td>Yes</td>
+</tr>
+<tr class="odd">
+<td>Configure components, register files, upload and process</td>
+<td>No</td>
+<td>No</td>
+<td>Yes</td>
+</tr>
+<tr class="even">
+<td>Grant/revoke document access, archive management and recovery</td>
+<td>No</td>
+<td>No</td>
+<td>Yes</td>
+</tr>
+</tbody>
+</table></div>
+<p>An account can only read its explicitly granted documents. The owner administers a single lab workspace, not an independently qualified enterprise multi-tenant service. Local operator/setup, identity and recovery controls are not customer-facing. Viewer/Reviewer users do not receive local administrator privileges.</p>
+<h3 id="3-browse-and-inspect-a-document">3. Browse and inspect a document</h3>
+<ol type="1">
+<li>Open the workbench. Expand <strong>Registered archive files</strong> if needed.</li>
+<li>Filter by name/folder/ID; choose a granted PDF. Select <strong>Open</strong>. Reload the list if processing is ongoing.</li>
+<li>Review pages and labels: Digital, Scanned, Mixed, Blank/unknown, Extracted, Needs review, Failed. Some pages may be unavailable; do not infer missing content is correct.</li>
+<li>Use <strong>Download original PDF</strong> to compare each page. Inputs may be rejected by containment safeguards, even if otherwise legitimate. Original text and corrected reviewed text are distinct.</li>
+</ol>
+<h3 id="4-reviewer-review-and-approve">4. Reviewer: review and approve</h3>
+<ol type="1">
+<li>Open <strong>Document review</strong> (owner) or the granted workbench. Select a document; compare extraction with original PDF visually.</li>
+<li>Check each block, especially Persian joins/digits, dates, identifiers, signs, tables and layout. Correct text where provided.</li>
+<li>Confirm reviewed digital page, or choose <strong>Approve corrected text</strong> only after full comparison. Approval makes reviewed passages eligible for retrieval. Never approve unreadable or uncertain text; leave it pending and tell the operator.</li>
+<li>A changed reference original invalidates prior retrieval; ask owner to register and review its new version. No silent automatic approval.</li>
+</ol>
+<h3 id="5-ask-with-sources">5. Ask with sources</h3>
+<ol type="1">
+<li>Choose a reviewed document; expand <strong>Include additional approved sources</strong> (when available) and select only relevant granted documents.</li>
+<li>Enter a specific question, select <strong>Ask approved pages</strong> and wait. A configured local model endpoint is required.</li>
+<li>Review the <strong>Lab answer (review required)</strong> and <strong>Retrieved sources</strong>. Compare quoted text, document/page and block identifiers against originals. No answer or insufficient evidence is valid; clarify scope rather than inventing facts. A structurally valid citation is not a guarantee of truth or relevance.</li>
+</ol>
+<h3 id="6-translate-a-passage">6. Translate a passage</h3>
+<ol type="1">
+<li>Select an approved block in the workbench. Select Persian to English or English to Persian.</li>
+<li>Request translation; inspect the unapproved machine draft. Compare all protected numbers, signs and identifiers and correct manually if necessary.</li>
+<li>A Reviewer or owner may confirm a translation only after comparisons. Saving is final for that version/direction; automated numeric checks do not establish translation accuracy. Viewer may request a draft but not approve.</li>
+<li>Unconfirmed translations are not included in exports. Translation text does not replace source retrieval text.</li>
+</ol>
+<h3 id="7-export-reviewed-work">7. Export reviewed work</h3>
+<ol type="1">
+<li>Select JSON, Markdown or DOCX in the document workbench.</li>
+<li>Check reviewed portions are present and appropriate; exports contain source content/version, citations and reviewed translations where available. JSON may include review history and original extraction.</li>
+<li>Save to an authorized local destination. Exports are not encrypted; no automatic generation of absent translations. Do not forward data to outside services without authorization.</li>
+</ol>
+<h3 id="8-personalize-or-troubleshoot">8. Personalize or troubleshoot</h3>
+<ul>
+<li>Appearance → System, Light or Dark and palette. Interface language changes the UI only, not OCR language or translation direction.</li>
+<li>Model unavailable: ask owner to validate the configured local model; no automatic cloud fallback.</li>
+<li>Failed/low-quality extraction: compare original, leave unapproved, inform operator. Processing may be queued; reload list rather than repeated upload. Lab PDF upload capped at 8 MiB; scan complexity, page/render or active-content safeguards may reject files.</li>
+<li>Missing document: grant revoked, file source changed, review pending or processing failed; contact owner rather than bypass.</li>
+<li>No production SLA, signed installer, qualified confidential profile or unrestricted archive/multi-user deployment. All outputs require human review.</li>
+</ul>
+<p><strong>Supported scope:</strong> Synthetic/public Personal Lab; commercial and confidential release remain blocked. Public contact: <a href="mailto:cyrusasha.tech@gmail.com">cyrusasha.tech@gmail.com</a> | <a href="mailto:cyrusasha.tech@outlook.com">cyrusasha.tech@outlook.com</a>. Product documentation: <a href="https://hamzeh-asadi.github.io/CyrusAsha-Docs/">https://hamzeh-asadi.github.io/CyrusAsha-Docs/</a> .</p>
+<section class="section"><h2>Historical lab illustration</h2><figure><img src="../../assets/private-ai-review.png" alt="Historical synthetic lab screenshot, review workflow; not a guarantee of the currently installed UI."><figcaption>Historical synthetic lab screenshot, review workflow; not a guarantee of the currently installed UI.</figcaption></figure></section><section class="section"><h2>Related documentation</h2><ul><li><a href="PUBLIC-USER-MANUAL-fa.html" lang="fa" hreflang="fa">راهنمای کاربری CyrusAsha Private AI — آزمایشگاه شخصی</a></li></ul></section></article><section class="cta-panel"><h2>Discuss a controlled demonstration</h2><p>Visit the official website to discuss a pilot and your language, workflow, deployment and acceptance criteria.</p><a class="cta" href="https://hamzeh-asadi.runasp.net/cyrusasha">Official website</a><div class="public-contact"><h3>Official contact</h3><ul class="contact-list"><li><a class="contact-link" href="mailto:cyrusasha.tech@gmail.com"><bdi>cyrusasha.tech@gmail.com</bdi></a></li><li><a class="contact-link" href="mailto:cyrusasha.tech@outlook.com"><bdi>cyrusasha.tech@outlook.com</bdi></a></li><li><a class="contact-link" href="https://t.me/CyrusAshaTech?direct">Telegram direct message</a></li><li><a class="contact-link" href="https://www.linkedin.com/in/hamzeh-asadi/">LinkedIn (professional profile)</a></li></ul><p class="muted">News channels (announcements only, not support or direct messaging).</p><ul class="contact-list news-links"><li><a class="contact-link" href="https://t.me/CyrusAshaTech">Telegram news</a></li><li><a class="contact-link" href="https://whatsapp.com/channel/0029VbEBOUpC6ZvcNJJt4H2r">WhatsApp news channel</a></li></ul></div></section></main><footer class="shell footer"><span>CyrusAsha · Controlled preview · scope and availability confirmed in writing</span><a href="https://hamzeh-asadi.runasp.net/cyrusasha">Official website</a><a href="https://github.com/hamzeh-asadi">GitHub</a><a href="../../open-source.html">Open-source tools</a></footer></body></html>

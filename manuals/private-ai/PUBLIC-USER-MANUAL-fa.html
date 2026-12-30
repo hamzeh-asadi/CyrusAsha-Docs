@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="راهنمای کاربری CyrusAsha Private AI — آزمایشگاه شخصی"><title>راهنمای کاربری CyrusAsha Private AI — آزمایشگاه شخصی | CyrusAsha</title><link rel="stylesheet" href="../../style.css"></head><body><a class="skip" href="#content">پرش به محتوا</a><header class="site"><div class="shell top"><a class="brand" href="../../fa/index.html"><img class="brand-mark" src="../../fa/../assets/cyrusasha-logo.png" alt="نشان عقاب آبی و طلایی" width="96" height="96"><span><strong>CyrusAsha</strong><small>مستندات محصولات</small></span></a><nav aria-label="محصولات"><a href="../../fa/index.html">محصولات</a><a href="../../fa/eis.html">EIS</a><a href="../../fa/private-ai.html">Private AI</a><a href="../../fa/pdf-translator.html">PDF Translator Pro</a><a href="../../fa/bidar-generation.html">BidarGeneration</a><a href="../../fa/open-source.html">متن‌باز</a><a class="language" href="PUBLIC-USER-MANUAL-en.html" lang="en" hreflang="en">English</a></nav></div></header><main id="content" class="shell"><article class="manual-document"><nav class="manual-actions" aria-label="راهنما"><a href="../../fa/private-ai.html">بازگشت به معرفی محصول</a><a href="PUBLIC-USER-MANUAL-fa.md">نسخه Markdown</a></nav><h1 id="راهنمای-کاربری-cyrusasha-private-ai--آزمایشگاه-شخصی">راهنمای کاربری CyrusAsha Private AI — آزمایشگاه شخصی</h1>
+<p><strong>دامنه نسخه:</strong> نسخه ۰٫۲٫۰ V2 Personal Lab، نمونه آزمایشی کنترل‌شده، نه عرضه تجاری. فقط اسناد ساختگی یا از پیش عمومی مجازند. اسناد مشتری، کارمند، محرمانه، پزشکی، حقوقی و مالی واقعی وارد نکنید. فایل‌ها و پایگاه داده فعال در سطح برنامه رمزگذاری نشده‌اند؛ ایزوله‌سازی میزبان و آمادگی تولید تأیید نشده است. رمزگذاری نسخه پشتیبان، مخزن فعال را رمزگذاری نمی‌کند.</p>
+<nav class="manual-toc" aria-label="فهرست مطالب"><h2>فهرست مطالب</h2><ol><li><a href="#۱-معرفی">۱. معرفی</a></li><li><a href="#۲-ورود-و-سطوح-دسترسی">۲. ورود و سطوح دسترسی</a></li><li><a href="#۳-مشاهده-سند">۳. مشاهده سند</a></li><li><a href="#۴-بازبین-تصحیح-و-تأیید">۴. بازبین: تصحیح و تأیید</a></li><li><a href="#۵-پرسش-با-منبع">۵. پرسش با منبع</a></li><li><a href="#۶-ترجمه-بخش-انتخابشده">۶. ترجمه بخش انتخاب‌شده</a></li><li><a href="#۷-خروجی">۷. خروجی</a></li><li><a href="#۸-ظاهر-و-رفع-عیب">۸. ظاهر و رفع عیب</a></li></ol></nav><h2 id="۱-معرفی">۱. معرفی</h2>
+<p>برنامه برای سامان‌دهی فایل‌های محلی، استخراج و بازبینی متن PDF، پرسش مبتنی بر متن تأییدشده همراه منبع، ترجمه فارسی ↔︎ انگلیسی و خروجی بررسی‌شده طراحی شده است. رابط فارسی راست‌چین و انگلیسی دارد. پردازش به ابزارها و مدل محلی سازگار و قبلاً نصب‌شده وابسته است؛ بسته خودکار ابزار/مدل یا OCR دارای صلاحیت عرضه نشده است. وجود بسته عربی دلیل تأیید کیفیت عربی نیست.</p>
+<h2 id="۲-ورود-و-سطوح-دسترسی">۲. ورود و سطوح دسترسی</h2>
+<p>۱. از مسئول محلی، نمونه آزمایشی و حساب مخصوص دریافت کنید. از روشن‌بودن سرویس و تأیید وضعیت استخراج و مدل مطمئن شوید؛ سرویس را روی اینترنت یا شبکه عمومی منتشر نکنید. ۲. رابط ارائه‌شده را باز و زبان را انتخاب کنید. با حساب تخصیص‌یافته وارد شوید و «ادامه / Continue» را بزنید. اطلاعات ورود را به دیگران ندهید. ۳. نشست پس از یک ساعت یا راه‌اندازی مجدد پایان می‌یابد؛ ورود تازه همان حساب، نشست قبلی را بی‌اعتبار می‌کند. پایان کار خروج کنید؛ بستن مرورگر سرویس را متوقف نمی‌کند.</p>
+<div class="manual-table" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th scope="col">امکان</th>
+<th scope="col">مشاهده‌گر Viewer</th>
+<th scope="col">بازبین Reviewer</th>
+<th scope="col">مالک/Admin فضای آزمایشی</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>مشاهده سند و PDF دارای مجوز</td>
+<td>بله</td>
+<td>بله</td>
+<td>بله</td>
+</tr>
+<tr class="even">
+<td>دانلود اصل، خروجی بازبینی‌شده، پرسش و پیش‌نویس ترجمه</td>
+<td>بله</td>
+<td>بله</td>
+<td>بله</td>
+</tr>
+<tr class="odd">
+<td>اصلاح/تأیید متن و تأیید ترجمه</td>
+<td>خیر</td>
+<td>بله</td>
+<td>بله</td>
+</tr>
+<tr class="even">
+<td>تنظیم اجزا، ثبت فایل، بارگذاری و پردازش</td>
+<td>خیر</td>
+<td>خیر</td>
+<td>بله</td>
+</tr>
+<tr class="odd">
+<td>تخصیص/لغو دسترسی، مدیریت آرشیو و بازیابی</td>
+<td>خیر</td>
+<td>خیر</td>
+<td>بله</td>
+</tr>
+</tbody>
+</table></div>
+<p>مالک صرفاً مدیر فضای آزمایشیِ تک‌سازمانی است؛ مشاهده‌گر یا بازبین دسترسی مدیریت محلی یا سرور ندارد. مدیریت چندسازمانی مستقل تأیید نشده است.</p>
+<h2 id="۳-مشاهده-سند">۳. مشاهده سند</h2>
+<p>۱. فضای کار را باز کنید و در صورت نیاز «فایل‌های ثبت‌شده آرشیو / Registered archive files» را گسترش دهید. ۲. با نام، پوشه یا شناسه فیلتر کنید. سند مجاز را انتخاب و «بازکردن / Open» را بزنید. برای پردازش در صف، فهرست را تازه کنید. ۳. صفحه‌ها و وضعیت‌های دیجیتال، اسکن، ترکیبی، خالی/نامشخص، استخراج‌شده، نیازمند بازبینی یا ناموفق را ببینید. نبود متن را به معنی صحت فرض نکنید. ۴. اصل PDF را دانلود و مقایسه کنید. ممکن است محافظ‌های آزمایشگاه برخی PDFهای ظاهراً سالم را رد کنند.</p>
+<h2 id="۴-بازبین-تصحیح-و-تأیید">۴. بازبین: تصحیح و تأیید</h2>
+<p>۱. سند را در فضای کار باز کنید. اصل PDF را کنار متن استخراج‌شده بررسی کنید. ۲. اتصال حروف فارسی، ارقام، تاریخ، علامت منفی، شناسه‌ها، جدول و چیدمان را خط‌به‌خط کنترل کنید. بلوک‌های قابل اصلاح را تصحیح کنید. ۳. فقط پس از بررسی کامل گزینه تأیید صفحه دیجیتال یا «تأیید متن اصلاح‌شده / Approve corrected text» را بزنید. متن اولیه و اصلاح‌شده جدا می‌مانند؛ تنها متن تأییدشده وارد جستجو می‌شود. متن ناخوانا را تأیید نکنید. ۴. اگر اصل منبع ارجاعی تغییر کند، پاسخ‌های قبلی معتبر نیستند؛ از مالک بخواهید نسخه جدید را ثبت کند و دوباره بازبینی کنید.</p>
+<h2 id="۵-پرسش-با-منبع">۵. پرسش با منبع</h2>
+<p>۱. سند تأییدشده را انتخاب کنید. اگر گزینه منابع بیشتر ظاهر شد، صرفاً اسناد مرتبط و مجاز را انتخاب کنید. ۲. پرسش روشن را وارد و «پرسش از صفحات تأییدشده / Ask approved pages» را بزنید. مدل محلی باید تنظیم و در دسترس باشد. ۳. پاسخ آزمایشی و منابع بازیابی‌شده را بررسی و نقل‌قول، شناسه بلوک و صفحه را با اصل مقایسه کنید. پاسخ ندادن یا مدارک ناکافی، نتیجه معتبری است؛ حدس نزنید. وجود ارجاع به‌تنهایی صحت علمی یا factual را تضمین نمی‌کند.</p>
+<h2 id="۶-ترجمه-بخش-انتخابشده">۶. ترجمه بخش انتخاب‌شده</h2>
+<p>۱. بلوک تأییدشده را انتخاب کنید. جهت فارسی به انگلیسی یا انگلیسی به فارسی را مشخص کنید. ۲. پیش‌نویس ترجمه ماشینی را بگیرید؛ اعداد، علامت‌ها و شناسه‌ها را با اصل مقایسه و دستی اصلاح کنید. ۳. فقط بازبین یا مالک می‌تواند پس از کنترل، ترجمه را تأیید کند. ذخیره برای همان نسخه و جهت نهایی است. کنترل عددی به تنهایی کیفیت ترجمه را تضمین نمی‌کند. ۴. پیش‌نویس تأییدنشده در خروجی نمی‌آید؛ ترجمه جایگزین متن اصلی در جست‌وجو نمی‌شود.</p>
+<h2 id="۷-خروجی">۷. خروجی</h2>
+<p>۱. در فضای سند فرمت JSON، Markdown یا DOCX را انتخاب کنید. ۲. بخش‌های بازبینی‌شده، نسخه سند، منابع و ترجمه‌های تأییدشده را بررسی کنید. JSON ممکن است تاریخچه بازبینی و متن استخراج‌شده اولیه را نیز داشته باشد. ۳. در مقصد محلی مجاز ذخیره کنید. خروجی رمزگذاری‌شده نیست و ترجمه غایب را خودکار تولید نمی‌کند. داده را بدون مجوز نباید بیرون از محیط منتقل کرد.</p>
+<h2 id="۸-ظاهر-و-رفع-عیب">۸. ظاهر و رفع عیب</h2>
+<ul>
+<li>در «ظاهر / Appearance» حالت سیستم، روشن، تیره و پالت رنگی را انتخاب کنید. زبان رابط مستقل از OCR و جهت ترجمه است.</li>
+<li>مدل در دسترس نیست: مالک باید مدل محلی را اعتبارسنجی کند؛ fallback ابری خودکار ندارد.</li>
+<li>استخراج ضعیف یا مردود: اصل را مقایسه و متن را در حالت نیازمند بررسی بگذارید. آپلود آزمایشی PDF حداکثر ۸ MiB؛ پیچیدگی اسکن، محدودیت صفحه/تصویر و محتوا ممکن است سبب رد شوند.</li>
+<li>سند غایب: احتمال لغو دسترسی، تغییر منبع، صف یا خطای پردازش؛ با مالک هماهنگ کنید.</li>
+<li>نسخه امضاشده، SLA، محرمانگی تجاری یا اجرای چندسازمانی در حال حاضر تأیید نشده است. خروجی نیازمند بازبینی انسان است.</li>
+</ul>
+<p><strong>تماس:</strong> <a href="mailto:cyrusasha.tech@gmail.com">cyrusasha.tech@gmail.com</a> | <a href="mailto:cyrusasha.tech@outlook.com">cyrusasha.tech@outlook.com</a><br />
+مستندات عمومی: <a href="https://hamzeh-asadi.github.io/CyrusAsha-Docs/">https://hamzeh-asadi.github.io/CyrusAsha-Docs/</a></p>
+<section class="section"><h2>تصویر نمونه تاریخی</h2><figure><img src="../../assets/private-ai-review.png" alt="تصویر تاریخی گردش بازبینی با داده ساختگی؛ تضمین تطابق رابط فعلی نیست."><figcaption>تصویر تاریخی گردش بازبینی با داده ساختگی؛ تضمین تطابق رابط فعلی نیست.</figcaption></figure></section><section class="section"><h2>مستندات مرتبط</h2><ul><li><a href="PUBLIC-USER-MANUAL-en.html" lang="en" hreflang="en">CyrusAsha Private AI — Personal Lab user guide</a></li></ul></section></article><section class="cta-panel"><h2>درخواست دموی کنترل‌شده</h2><p>برای بررسی پایلوت، زبان، فرایند، نحوه نصب و معیار پذیرش سازمان خود از طریق وب‌سایت رسمی با ما در ارتباط باشید.</p><a class="cta" href="https://hamzeh-asadi.runasp.net/cyrusasha">وب‌سایت رسمی</a><div class="public-contact"><h3>راه‌های ارتباطی رسمی</h3><ul class="contact-list"><li><a class="contact-link" href="mailto:cyrusasha.tech@gmail.com"><bdi>cyrusasha.tech@gmail.com</bdi></a></li><li><a class="contact-link" href="mailto:cyrusasha.tech@outlook.com"><bdi>cyrusasha.tech@outlook.com</bdi></a></li><li><a class="contact-link" href="https://t.me/CyrusAshaTech?direct">گفت‌وگوی مستقیم تلگرام</a></li><li><a class="contact-link" href="https://www.linkedin.com/in/hamzeh-asadi/">لینکدین (پروفایل حرفه‌ای)</a></li></ul><p class="muted">کانال‌های اطلاع‌رسانی (فقط اخبار؛ نه پشتیبانی یا گفت‌وگو).</p><ul class="contact-list news-links"><li><a class="contact-link" href="https://t.me/CyrusAshaTech">اخبار تلگرام</a></li><li><a class="contact-link" href="https://whatsapp.com/channel/0029VbEBOUpC6ZvcNJJt4H2r">کانال خبری واتس‌اپ</a></li></ul></div></section></main><footer class="shell footer"><span>CyrusAsha · پیش‌نمایش کنترل‌شده · دامنه و عرضه پس از تأیید مکتوب</span><a href="https://hamzeh-asadi.runasp.net/cyrusasha">وب‌سایت رسمی</a><a href="https://github.com/hamzeh-asadi">GitHub</a><a href="../../fa/open-source.html">ابزارهای متن‌باز</a></footer></body></html>

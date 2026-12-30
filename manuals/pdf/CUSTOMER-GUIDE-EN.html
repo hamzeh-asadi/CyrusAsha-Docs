@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Customer evaluation guide — CyrusAsha PDF Translator Pro"><title>Customer evaluation guide — CyrusAsha PDF Translator Pro | CyrusAsha</title><link rel="stylesheet" href="../../style.css"></head><body><a class="skip" href="#content">Skip to content</a><header class="site"><div class="shell top"><a class="brand" href="../../index.html"><img class="brand-mark" src="../../assets/cyrusasha-logo.png" alt="Blue and gold eagle emblem" width="96" height="96"><span><strong>CyrusAsha</strong><small>Product documentation</small></span></a><nav aria-label="Products"><a href="../../index.html">Products</a><a href="../../eis.html">EIS</a><a href="../../private-ai.html">Private AI</a><a href="../../pdf-translator.html">PDF Translator Pro</a><a href="../../bidar-generation.html">BidarGeneration</a><a href="../../open-source.html">Open source</a><a class="language" href="CUSTOMER-GUIDE-FA.html" lang="fa" hreflang="fa">فارسی</a></nav></div></header><main id="content" class="shell"><article class="manual-document"><nav class="manual-actions" aria-label="Guide navigation"><a href="../../pdf-translator.html">Back to product brochure</a><a href="CUSTOMER-GUIDE-EN.md">Markdown source</a></nav><h1 id="customer-evaluation-guide--cyrusasha-pdf-translator-pro">Customer evaluation guide — CyrusAsha PDF Translator Pro</h1>
+<p><strong>Version 1.0.0 | local single-user controlled evaluation, synthetic documents only</strong></p>
+<p>This user guide describes the visible workflow in the currently reviewed interface. Availability depends on the installed environment, selected engines and enabled features. It is not a developer, host operator or local administrative manual. Do not treat the trial as a commercial release or upload customer documents.</p>
+<nav class="manual-toc" aria-label="Table of contents"><h2>Contents</h2><ol><li><a href="#1-before-first-use">1. Before first use</a></li><li><a href="#2-pages-and-shortcuts">2. Pages and shortcuts</a></li><li><a href="#3-extract-only-recommended-first-job">3. Extract only (recommended first job)</a></li><li><a href="#4-convert--translate">4. Convert &amp; translate</a></li><li><a href="#5-ocr-layout-and-trust">5. OCR, layout and trust</a></li><li><a href="#6-jobs-and-reviewing-results">6. Jobs and reviewing results</a></li><li><a href="#review-checklist-repeat-for-every-delivered-draft">Review checklist (repeat for every delivered draft)</a></li><li><a href="#7-archive">7. Archive</a></li><li><a href="#8-other-pages">8. Other pages</a></li><li><a href="#9-trouble-and-safe-exit">9. Trouble and safe exit</a></li><li><a href="#release-boundary">Release boundary</a></li></ol></nav><h2 id="1-before-first-use">1. Before first use</h2>
+<ol type="1">
+<li>Obtain the authorized evaluation package from CyrusAsha Technologies; an unsigned or modified archive is not a trusted production installer.</li>
+<li>Prefer a separate evaluation machine/account with sufficient disk, memory and a tested backup. Use only a synthetic sample you can visually verify.</li>
+<li>On Windows, use the provided Start launcher after the package prerequisites are ready. The application opens a browser-style local window. The exact first-time setup/verification requirements vary by package; obtain administrator help rather than changing model/runtime/network settings yourself.</li>
+<li>If startup indicates that OpenDataLoader or Java is unavailable, stop and ask the authorized operator to verify the environment. Do not download unverified runtimes or disable protections.</li>
+<li>On the toolbar choose English or Persian and the preferred theme. The app is local; do not expose it to an internet-facing host, reverse proxy or LAN.</li>
+<li>Do not provide API credentials, private PDFs or sensitive data to a public support bot. Only synthetic material should be used in the current pilot.</li>
+</ol>
+<h2 id="2-pages-and-shortcuts">2. Pages and shortcuts</h2>
+<div class="manual-table" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th scope="col">Shortcut</th>
+<th scope="col">Page</th>
+<th scope="col">Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Alt+1</td>
+<td>Convert &amp; translate</td>
+<td>Source files, extraction/translation choices, destination and job start</td>
+</tr>
+<tr class="even">
+<td>Alt+2</td>
+<td>Jobs</td>
+<td>Queue, progress, previews, reports and downloads</td>
+</tr>
+<tr class="odd">
+<td>Alt+3</td>
+<td>Archive</td>
+<td>Optional local managed copies and lifecycle</td>
+</tr>
+<tr class="even">
+<td>Alt+4</td>
+<td>Hybrid server</td>
+<td>Runtime status (operator-managed configuration)</td>
+</tr>
+<tr class="odd">
+<td>Alt+5</td>
+<td>Setup &amp; updates</td>
+<td>Read environment status; installer actions are operator managed</td>
+</tr>
+<tr class="even">
+<td>Alt+6</td>
+<td>Sanitize rules</td>
+<td>User-defined matching/redaction rules; validate on synthetic data</td>
+</tr>
+<tr class="odd">
+<td>Alt+7</td>
+<td>Settings</td>
+<td>Interface preferences and approved settings</td>
+</tr>
+<tr class="even">
+<td>Alt+8</td>
+<td>Help</td>
+<td>Product and support information</td>
+</tr>
+</tbody>
+</table></div>
+<p>Ctrl+O opens the file selection workflow; Ctrl+Enter initiates the conversion workflow when available. Prefer visible controls if keyboard shortcuts conflict with the browser/OS. The Translate settings are within Convert &amp; translate rather than a separate top-level page.</p>
+<h2 id="3-extract-only-recommended-first-job">3. Extract only (recommended first job)</h2>
+<ol type="1">
+<li>Open Convert &amp; translate. Select extraction/conversion only rather than translation.</li>
+<li>Use <strong>Input files</strong>, file chooser or drag-and-drop. Select one known PDF first. A folder can contain multiple PDFs; check the displayed file count before starting. Remove unintended inputs.</li>
+<li>Select the desired extraction output format (JSON, Markdown, HTML, plain text, or annotated PDF as supported). Structured JSON and readable HTML/Markdown are useful for comparison.</li>
+<li>Keep the default settings initially. Advanced extraction settings include line breaks, header/footer inclusion, hyperlinks, table detection, reading order, image output, image resolution and RTL handling. Exact availability depends on the installed engine. Keep safety filters enabled.</li>
+<li>Choose the default job output destination. A custom output destination, if offered, must be approved and backed up; avoid shared/unknown folders or overwriting unrelated files.</li>
+<li>Click Start after the input count, format and environment are ready. In Jobs, select the new item and watch its state.</li>
+<li>Compare the output with the original. Verify page order, text, headings, tables, labels, IDs, amounts and symbols. Do not regard a successful extraction as a certificate of completeness.</li>
+</ol>
+<h2 id="4-convert--translate">4. Convert &amp; translate</h2>
+<ol type="1">
+<li>Return to Convert &amp; translate; choose the translation task. The selected input and output destination are retained when switching tasks, but review them again.</li>
+<li>Choose source and target languages (for example, EN → FA). Select a known authorized model configuration provided by the operator. Language choices or model names in the UI are not claims of validated coverage.</li>
+<li>Where offered, specify glossary entries and technical terms using only non-sensitive material. Test a small sample before a full document.</li>
+<li>Select translated output formats (e.g., HTML, Markdown, DOCX, PDF or structured JSON, depending on installed requirements) and review/report output. Reflow is the default: exact original pagination and pixel matching are not assured.</li>
+<li>Use the approved local model. Provider availability, model setup, external access and data processing decisions belong to the authorized operator. Do not switch external sending on yourself.</li>
+<li>Where applicable select OCR/vision settings under the approved evaluation profile. A deterministic native PDF may not need OCR; scanned/image-only pages require careful inspection. OCR candidates never establish an approved result.</li>
+<li>Start, then check the job and individual file outputs. If partial/failed/review-required, retain the warning/report; do not relabel a file as accepted. Retry only after resolving a specific cause, using a new output destination if needed.</li>
+<li>If source and target are the same language, clean conversion may be reported as skipped (translation coverage N/A). A skipped result is not an accuracy measure.</li>
+</ol>
+<h2 id="5-ocr-layout-and-trust">5. OCR, layout and trust</h2>
+<ul>
+<li>Keep the normal engine profile selected by the operator. Native selectable text is distinct from an image-derived reading. Hybrid may process complex tables and scans; the optional runtime is not installed in every package.</li>
+<li>For scanned documents, review each original page for unrecognized characters, blank/missing regions, mixed scripts, poor contrast, skew, and row/column associations.</li>
+<li>A detected OCR text block remains a draft even when confidence is high or it contains no detected numbers. Human checking for wholly omitted fields is required. Optional independent OCR can disagree, be unavailable or corroborate literal tokens only; it cannot guarantee correctness. Do not replace source data automatically with a guessed sign/date/number.</li>
+<li>Persian/Arabic/Dari, historical fonts, handwriting, degraded scans, dense formulas and tables can be difficult. Arabic and Dari image OCR are experimental, not accuracy-certified.</li>
+<li>PDF output is reflowed and may visually differ from source. A readable PDF is not necessarily searchable or accessible. PDF/UA or accessibility certification is not provided. Inspect canonical draft and original, including text selection/extraction if needed.</li>
+</ul>
+<h2 id="6-jobs-and-reviewing-results">6. Jobs and reviewing results</h2>
+<ol type="1">
+<li>Open Jobs; select the specific job, then the file/result of interest. Search/filter the history if needed.</li>
+<li>Read the status: <strong>Queued</strong> means waiting for scheduling; <strong>Waiting for server</strong> means a required runtime is not ready; <strong>Running</strong> means processing. <strong>Done</strong> means the job finished, not that translation meaning or completeness is approved. <strong>Done with errors / Partial / Review required</strong> means unresolved conditions. <strong>Failed</strong> means do not use as delivered output; inspect the reason. <strong>Canceled</strong> means interruption, not completion.</li>
+<li>Inspect progress and file/page counts. A job can have multiple formats. Open its output preview where supported, or download the output and use a trusted local viewer. Some previews may be truncated or unavailable; this does not prove a file is complete.</li>
+<li>Read the per-document/job review report (JSON and optional readable report/sidecar). Check warnings for incorrect or uncertain text, numeric or sign mismatch, date formatting/order, glossary/proper nouns, review regions and page omissions.</li>
+<li>Compare each sensitive fact to the original visual source, not merely the OCR or translation: leading/trailing negatives, grouping separators, currency, percentages, leading-zero IDs, mixed-script IDs, dates and calendars; labels and corresponding table cells; page sequence; headings and footnotes; captions and embedded image text.</li>
+<li>The ordinary comparison/preview view does not record a final formal approval. Any named local attestation is a separate controlled feature and not a substitute for semantic verification. If a discrepancy remains, retain the draft; request human review.</li>
+<li>Download only the intended output and preserve the original PDF and review report; avoid sharing traces or reports containing document content. Use a new output name if correcting a result. Do not send partial or failed drafts automatically.</li>
+<li><strong>Do not use Delete job or Clear finished merely to tidy the list.</strong> Their confirmation text says jobs and logs are removed; generated job-folder outputs are deleted, whereas custom-folder outputs are kept. Download and verify required originals, outputs and reports first, and request operator authorization before deletion. Cancellation is supported; restart after interruption does not promise mid-job resume. Rerun a failed item only after resolving the concrete issue; check destination and source again.</li>
+</ol>
+<h3 id="review-checklist-repeat-for-every-delivered-draft">Review checklist (repeat for every delivered draft)</h3>
+<div class="manual-table" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th scope="col">Item</th>
+<th scope="col">Review</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Document identity</td>
+<td>Original file and intended version match</td>
+</tr>
+<tr class="even">
+<td>Pages and layout</td>
+<td>No blank/missing pages; reading order and table cells correct</td>
+</tr>
+<tr class="odd">
+<td>Numbers/dates/signs</td>
+<td>Literal and semantic meaning unchanged including calendar, negative signs and currency</td>
+</tr>
+<tr class="even">
+<td>Words and terminology</td>
+<td>No untranslated/missing passages, instruction text inserted, or invented terms</td>
+</tr>
+<tr class="odd">
+<td>Visual preview and PDF</td>
+<td>No clipping; selected text order manually checked where needed</td>
+</tr>
+<tr class="even">
+<td>Reports</td>
+<td>Every remaining warning documented; unresolved items not accepted</td>
+</tr>
+<tr class="odd">
+<td>Outcome</td>
+<td>Draft retained; authorized human decision separate from automated status</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="7-archive">7. Archive</h2>
+<p>The Archive page stores optional managed copies locally, not automatically. It is not a substitute for backups or a secure records-management product.</p>
+<ol type="1">
+<li>Use <strong>Add documents</strong> to import a supported file or <strong>From completed job</strong> to select a source/output offered by the application.</li>
+<li>Check which copy is being added. A selected job source is copied as it exists now, not as a historical source snapshot. Individual import copies are limited to 512 MiB; local capacity and policy may impose lower limits.</li>
+<li>Enter an optional label and group; choose Copy to archive, then check the managed record. Search filename/label and filter by group. Open PDF preview or download a managed copy.</li>
+<li>Hiding a record keeps its archive copy. Moving a managed archive copy to Trash affects that copy, not the original source or original job output. Restore operations depend on record state.</li>
+<li>Permanent deletion specifically affects the managed copy, is irreversible, and requires a separate confirmation. Verify target and backups before deletion. Do not delete original documents or evidence from the evaluation.</li>
+<li>Request operator-managed backup/recovery when needed. Do not assume that a copied document is encrypted, immutable, recoverable after all failures, or commercially compliant.</li>
+</ol>
+<h2 id="8-other-pages">8. Other pages</h2>
+<ul>
+<li><strong>Hybrid server:</strong> Shows local managed/off status. Request operator help if required runtime is unavailable; do not change remote URLs or start installation.</li>
+<li><strong>Setup &amp; updates:</strong> Observe prerequisites and messages. Request verified operator actions for setup, updates and runtime reuse. Do not use untrusted binaries.</li>
+<li><strong>Sanitize rules:</strong> Where authorized, create simple matching/redaction rules and test them against synthetic examples. Redaction does not prove private data is absent from all outputs, images, reports or caches; never upload the results automatically.</li>
+<li><strong>Settings:</strong> Use language, theme and supported non-sensitive preferences. Storage/model/network/credential/cache deletion and installation settings belong to a separately authorized local operator. No customer self-service host administration is provided.</li>
+<li><strong>Help:</strong> Product guidance and official contact links. Use the public support channel for generic product questions, not confidential files or credentials.</li>
+</ul>
+<h2 id="9-trouble-and-safe-exit">9. Trouble and safe exit</h2>
+<div class="manual-table" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th scope="col">Symptom</th>
+<th scope="col">Next step</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Application will not open / server unreachable</td>
+<td>Check local launch and request operator assistance. Do not expose local services.</td>
+</tr>
+<tr class="even">
+<td>Missing Java/OpenDataLoader</td>
+<td>Request prerequisite verification via Setup; do not repair/update a shared runtime without authorization.</td>
+</tr>
+<tr class="odd">
+<td>Required hybrid/model not ready</td>
+<td>Wait or cancel; ask the operator for the approved configuration.</td>
+</tr>
+<tr class="even">
+<td>Password-protected or unreadable PDF</td>
+<td>Confirm authorization and obtain a readable synthetic sample; do not try to bypass passwords.</td>
+</tr>
+<tr class="odd">
+<td>Partial result or numeric warning</td>
+<td>Keep review report; compare to original, do not send as final.</td>
+</tr>
+<tr class="even">
+<td>PDF text selection looks reordered</td>
+<td>Treat text layer as unverified; compare canonical draft and original.</td>
+</tr>
+<tr class="odd">
+<td>Preview unavailable</td>
+<td>Download the intended file for a trusted local viewer; check the warning first.</td>
+</tr>
+<tr class="even">
+<td>Archive capacity/error</td>
+<td>Preserve originals; ask the operator to verify storage and backup before changes.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Finish or cancel queued work intentionally; use Exit when ready, noting that active/queued jobs will be canceled if the app exits. Reopen using the authorized launcher. Contact <a href="https://hamzeh-asadi.github.io/CyrusAsha-Docs/">https://hamzeh-asadi.github.io/CyrusAsha-Docs/</a> or <a href="mailto:cyrusasha.tech@gmail.com">cyrusasha.tech@gmail.com</a> / <a href="mailto:cyrusasha.tech@outlook.com">cyrusasha.tech@outlook.com</a> for generic assistance. Do not send private document content, tokens, local paths or raw logs to public support.</p>
+<h2 id="release-boundary">Release boundary</h2>
+<p>Controlled synthetic evaluation only. Real multilingual held-out accuracy, clean-machine installation, signed distribution, dependency/model licences, hostile-host and data-isolation checks, and broader commercial acceptance remain to be verified. No production or confidential use is approved.</p>
+<section class="section"><h2>Historical lab illustration</h2><figure><img src="../../assets/pdf-review.png" alt="Historical synthetic lab screenshot, review workflow; not a guarantee of the currently installed UI."><figcaption>Historical synthetic lab screenshot, review workflow; not a guarantee of the currently installed UI.</figcaption></figure></section><section class="section"><h2>Related documentation</h2><ul><li><a href="PRODUCT-OVERVIEW-EN.html" lang="en" hreflang="en">CyrusAsha PDF Translator Pro</a></li><li><a href="PRODUCT-OVERVIEW-FA.html" lang="fa" hreflang="fa">CyrusAsha PDF Translator Pro — معرفی محصول</a></li><li><a href="CUSTOMER-GUIDE-FA.html" lang="fa" hreflang="fa">راهنمای ارزیابی کاربر — CyrusAsha PDF Translator Pro</a></li></ul></section></article><section class="cta-panel"><h2>Discuss a controlled demonstration</h2><p>Visit the official website to discuss a pilot and your language, workflow, deployment and acceptance criteria.</p><a class="cta" href="https://hamzeh-asadi.runasp.net/cyrusasha">Official website</a><div class="public-contact"><h3>Official contact</h3><ul class="contact-list"><li><a class="contact-link" href="mailto:cyrusasha.tech@gmail.com"><bdi>cyrusasha.tech@gmail.com</bdi></a></li><li><a class="contact-link" href="mailto:cyrusasha.tech@outlook.com"><bdi>cyrusasha.tech@outlook.com</bdi></a></li><li><a class="contact-link" href="https://t.me/CyrusAshaTech?direct">Telegram direct message</a></li><li><a class="contact-link" href="https://www.linkedin.com/in/hamzeh-asadi/">LinkedIn (professional profile)</a></li></ul><p class="muted">News channels (announcements only, not support or direct messaging).</p><ul class="contact-list news-links"><li><a class="contact-link" href="https://t.me/CyrusAshaTech">Telegram news</a></li><li><a class="contact-link" href="https://whatsapp.com/channel/0029VbEBOUpC6ZvcNJJt4H2r">WhatsApp news channel</a></li></ul></div></section></main><footer class="shell footer"><span>CyrusAsha · Controlled preview · scope and availability confirmed in writing</span><a href="https://hamzeh-asadi.runasp.net/cyrusasha">Official website</a><a href="https://github.com/hamzeh-asadi">GitHub</a><a href="../../open-source.html">Open-source tools</a></footer></body></html>
