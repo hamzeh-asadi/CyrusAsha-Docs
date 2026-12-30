@@ -4,7 +4,7 @@
 
 **Courses, products and consultations in one customer journey.**
 
-BidarGeneration is a portfolio example of a custom education and storefront application, not one of the three CyrusAsha commercial products. It illustrates a Persian-language catalog, multiple product types, account and administrative workflows, and a payment-integration architecture. It is a project under acceptance rather than a live, downloadable or production-ready public store.
+BidarGeneration is a portfolio example of a custom education and storefront application, not one of the three CyrusAsha commercial products. It illustrates a Persian-only application interface and catalog (with separate bilingual brochures), multiple product types, account and administrative workflows, and a payment-integration architecture. It is a project under acceptance rather than a live, downloadable or production-ready public store.
 
 ## Who it is for
 

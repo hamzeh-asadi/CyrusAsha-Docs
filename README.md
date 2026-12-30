@@ -13,4 +13,9 @@ Public-facing brochure content only. This repository does not contain product so
 
 All screenshots use synthetic test data; earlier branding is labeled. BidarGeneration is a separate custom portfolio example, not a fourth CyrusAsha product. No external scripts or font requests; static HTML and local assets. Print the individual brochure from a browser to make a PDF.
 
+[Open-source catalog (English)](https://hamzeh-asadi.github.io/CyrusAsha-Docs/open-source.html) · [فهرست ابزارهای متن‌باز](https://hamzeh-asadi.github.io/CyrusAsha-Docs/fa/open-source.html)
+
 Official website: [CyrusAsha](https://hamzeh-asadi.runasp.net/cyrusasha).
+
+
+Contact: [Telegram direct](https://t.me/CyrusAshaTech?direct) · cyrusasha.tech@gmail.com · cyrusasha.tech@outlook.com. News: [Telegram](https://t.me/CyrusAshaTech) · [WhatsApp channel](https://whatsapp.com/channel/0029VbEBOUpC6ZvcNJJt4H2r).
